@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "_comentario": "Guardar como: metas/{ic|ec}/{PERIODO}/metas.json (ej: metas/ic/202710/metas.json o metas/ec/202720/metas.json)",
+  "entidad": "Instituto",
+  "unidad": "ic",
+  "periodo": "202710",
+  "formatoFila": [
+    "l_dig",
+    "l_atl",
+    "l_hs",
+    "l_btl",
+    "l_b2b",
+    "l_tot",
+    "m_dig",
+    "m_atl",
+    "m_hs",
+    "m_btl",
+    "m_b2b",
+    "m_tot"
+  ],
+  "semanas": [
+    {
+      "idx": 0,
+      "sem": 37,
+      "year": 2026,
+      "label": "Sem 37 - 7/09/2026",
+      "start": "2026-09-07"
+    },
+    {
+      "idx": 1,
+      "sem": 38,
+      "year": 2026,
+      "label": "Sem 38 - 14/09/2026",
+      "start": "2026-09-14"
+    }
+  ],
+  "modalidades": {
+    "Resumen": [
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ],
+    "Distancia": [
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ],
+    "Presencial": [
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ],
+    "Semipresencial": [
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ]
+  },
+  "totalesOficiales": {
+    "Resumen": {
+      "Leads": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 },
+      "Matriculas": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 }
+    },
+    "Distancia": {
+      "Leads": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 },
+      "Matriculas": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 }
+    },
+    "Presencial": {
+      "Leads": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 },
+      "Matriculas": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 }
+    },
+    "Semipresencial": {
+      "Leads": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 },
+      "Matriculas": { "TODOS": 0, "DIGITAL": 0, "ATL": 0, "HS": 0, "BTL": 0, "B2B": 0 }
+    }
+  }
+}
